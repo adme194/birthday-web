@@ -14,44 +14,44 @@ export const CONFIG = {
 
   heroTitle: 'Selamat Ulang Tahun, Sayangku!',
   heroSubtitle:
-    'Terima kasih sudah lahir ke dunia dan jadi bagian paling hangat di hari-hariku. Semoga tahun ini penuh tawa, sehat selalu, dan semua yang kamu impikan pelan-pelan jadi nyata.',
+    'Makasih sayaaang udah terlahir di dunia ini dan selalu hadir serta menerangi di hari-hariku. Semoga tahun ini selalu ceria, sehat selalu, dan semua yang kamu impikan pelan-pelan jadikenyataan yaa ^_^.',
 
   // 6 foto untuk gelembung love (taruh file di public/images/)
   bubblePhotos: [
     {
       id: 1,
       src: '/images/foto1.jpg',
-      caption: 'Senyum favoritku sepanjang masa.',
+      caption: 'Senyum yang lebar lagi dong biar tambah manis.',
       date: 'Love 1',
     },
     {
       id: 2,
       src: '/images/foto2.jpg',
-      caption: 'Hari di mana semuanya terasa jauh lebih ringan karena ada kamu.',
+      caption: 'Duh.... tiada hari yang ringan tanpamu.',
       date: 'Love 2',
     },
     {
       id: 3,
       src: '/images/foto3.jpg',
-      caption: 'Lucu banget di foto ini, nggak pernah bosen lihatnya.',
+      caption: 'Lucu banget di foto ini, apalagi pas ketemu wkwkwkwk.',
       date: 'Love 3',
     },
     {
       id: 4,
       src: '/images/foto4.jpg',
-      caption: 'Satu dari banyak alasan kenapa aku selalu kangen.',
+      caption: 'Duh apakah ini lasan aku kangen ya.',
       date: 'Love 4',
     },
     {
       id: 5,
       src: '/images/foto5.jpg',
-      caption: 'Semoga kita bisa kumpulin ratusan foto lagi bareng-bareng.',
+      caption: 'Satu foto mana paten.... harusnya banyakin foto bareng kita.',
       date: 'Love 5',
     },
     {
       id: 6,
       src: '/images/foto6.jpg',
-      caption: 'Tetap jadi kamu yang hangat dan bikin betah ya.',
+      caption: 'Selalu jadi yang hangat dan saling support ya maniiis.',
       date: 'Love 6',
     },
   ],
@@ -79,7 +79,7 @@ export const CONFIG = {
   // Hadiah di dalam kartu gosok pada layar terakhir
   scratchReward: {
     title: '🎁 1x Voucher Bebas Request Apa Aja!',
-    desc: 'Berlaku buat jajan favorit, boneka/hadiah kecil, atau foto sepuasnya di hari date kita.',
+    desc: 'Berlaku buat jajan favorit, boneka/hadiah kecil, atau foto sepuasnya pas ngedate.',
   },
 
   // Isi surat cinta di layar terakhir
@@ -87,7 +87,7 @@ export const CONFIG = {
     greeting: 'Untuk kamu yang lagi ulang tahun,',
     paragraphs: [
       'Selamat bertambah usia ya. Aku bersyukur banget bisa kenal, dekat, dan jalan bareng kamu sampai hari ini.',
-      'Semoga di umur yang baru ini kamu selalu dikelilingi hal-hal baik, dijauhkan dari capek yang berlebihan, dan selalu ingat kalau ada aku yang siap dengerin cerita kamu kapan aja.',
+      'Semoga di umur yang baru ini kamu bisa menjadi lebih baik lagi, sehat selalu, dijauhkan dari capek yang berlebihan (tapi kalau sama kamu nggak capek sih), dan selalu ingat kalau ada aku yang siap dengerin cerita kamu kapan aja.',
       'Tiket ngedate di bawah ini resmi berlaku buat kamu. Tinggal kirim jadwalnya ke aku, sisanya biar aku yang siapin. Happy birthday sekali lagi, sayang!',
     ],
     signature: 'Dari orang yang selalu sayang kamu',
